@@ -1,2 +1,28 @@
-# Cognetix_Titanic_Survival_Prediction_Task-3_level-1
-Machine Learning project to predict Titanic passenger survival using classification algorithms, data preprocessing, and model evaluation.
+# Titanic Survival Prediction
+
+## Objective
+Predict whether a passenger survived using machine learning.
+
+## Workflow
+- Data Cleaning (handled missing values)
+- Feature Engineering
+- Model Training (Random Forest)
+- Model Evaluation
+
+## Features Used
+- Pclass
+- Age
+- Sex
+- Fare
+- SibSp
+- Parch
+
+## Results
+- Accuracy: ~80–85%
+
+## How to Run
+1. Install requirements
+2. Run notebook
+
+## Dataset
+https://www.kaggle.com/c/titanic/data
